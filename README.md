@@ -1,3 +1,20 @@
+# 万物尺度
+
+沿对数尺度从普朗克长度一路缩放到宇宙大尺度结构，用三维模型和数据对照跨越 62 个数量级的尺寸差异。
+
+[打开在线演示](https://johnhuasheng.github.io/project-gallery/play/scale-of-everything/) · [手机与电脑浏览](https://johnhuasheng.github.io/project-gallery/scale-of-everything/) · [作品目录](https://johnhuasheng.github.io/project-gallery/)
+
+## 从这里开始
+
+- [数据与授权](https://github.com/johnhuasheng/scale-of-everything/blob/main/DATA_SOURCES_AND_LICENSES.md)
+- [交互源码](https://github.com/johnhuasheng/scale-of-everything/tree/main/src)
+
+[MIT 许可](./LICENSE) · MIT 仅适用于 johnhuasheng 有权许可的原创程序代码。第三方代码、教程与示例、课程文档、数据、模型、硬件设计、字体和影音图片均保留各自权利及原许可。
+
+---
+
+## 原项目文档
+
 # 尺度之旅 — Scale of Everything
 
 > **跨越 62 个数量级（$10^{-35}\text{ m} \sim 10^{27}\text{ m}$）的交互式三维数字科学博物馆**  
